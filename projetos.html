@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos - ONG Impacto Social</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <header class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">ONG Impacto Social</a>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle-input">
+                <label for="menu-toggle" class="menu-hamburguer" aria-label="Abrir menu">
+                    &#9776;
+                </label>
+                <nav class="nav-desktop">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li class="dropdown">
+                            <a href="projetos.html">Projetos</a>
+                            <div class="dropdown-menu">
+                                <a href="#projeto-educacao">Educação</a>
+                                <a href="#projeto-alimento">Alimentação</a>
+                            </div>
+                        </li>
+                        <li><a href="cadastro.html">Participe</a></li>
+                    </ul>
+                </nav>
+                <nav class="nav-mobile">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="projetos.html">Projetos</a></li>
+                        <li><a href="cadastro.html">Participe</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">
+            <h2>Nossos Projetos Sociais</h2>
+
+            <div class="alert alert-sucesso">
+                <strong>Sucesso!</strong> Nossos projetos estão impactando vidas.
+            </div>
+
+            <div class="row">
+                <article class="col-6 col-card col-sm-12" id="projeto-educacao">
+                    <div class="card">
+                        <img src="imagens/projeto-educacao.jpg" alt="Crianças em sala de aula" class="card-img">
+                        <div class="card-body">
+                            <span class="tag">Educação</span>
+                            <h3>Projeto Educação para Todos</h3>
+                            <p>Focamos em reforço escolar e atividades extracurriculares para crianças em situação de
+                                vulnerabilidade social.</p>
+                            <a href="cadastro.html" class="btn btn-secundario">Saiba Mais</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-6 col-card col-sm-12" id="projeto-alimento">
+                    <div class="card">
+                        <img src="imagens/projeto-alimento.jpeg" alt="Voluntários distribuindo alimentos"
+                            class="card-img">
+                        <div class="card-body">
+                            <span class="tag">Alimentação</span>
+                            <h3>Projeto Sopa Comunitária</h3>
+                            <p>Distribuição semanal de alimentos e refeições para pessoas em situação de rua, garantindo
+                                segurança alimentar.</p>
+                            <a href="cadastro.html" class="btn btn-secundario">Saiba Mais</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <section class="container" style="text-align: center; padding-top: var(--esp-5);">
+                <h2>Como Participar</h2>
+                <p>Seu tempo e sua doação fazem a diferença.</p>
+                <a href="cadastro.html" class="btn btn-primario">Quero ser Voluntário</a>
+                <a href="cadastro.html" class="btn btn-secundario" style="margin-left: var(--esp-2);">Quero Doar</a>
+            </section>
+        </main>
+
+        <footer>
+            <section class="container">
+                <h2>Informações de Contato</h2>
+                <address>
+                    Rua das Causas Sociais, 123 - Centro<br>
+                    Cidade, Estado - CEP 12345-678<br>
+                </address>
+                <p>&copy; 2025 ONG Impacto Social. Todos os direitos reservados.</p>
+            </section>
+        </footer>
+    </div>
+
+</body>
+
+</html>
